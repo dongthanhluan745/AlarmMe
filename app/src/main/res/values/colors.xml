@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Giữ giá trị trùng AlarmPalette (Color.kt) nếu đổi màu. -->
+    <color name="palette_primary">#FFE7000B</color>
+    <color name="palette_background">#FF030712</color>
+    <color name="palette_surface">#FF0E1420</color>
+    <color name="black">#FF030712</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

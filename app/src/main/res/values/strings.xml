@@ -1,0 +1,36 @@
+<resources>
+    <string name="app_name">AlarmMe</string>
+    <string name="action_continue">Continue</string>
+
+    <string name="onboarding_title_1">Welcome</string>
+    <string name="onboarding_description_1">The ultimate protection app to keep your phone safe from unauthorized access and prying eyes.</string>
+
+    <string name="onboarding_title_2">Instant Alarm System</string>
+    <string name="onboarding_description_2">Loud alarm triggers immediately when someone tries to touch or move your phone without permission.</string>
+
+
+    <string name="onboarding_title_3">PIN Protection</string>
+    <string name="onboarding_description_3">Secure PIN lock ensures only you can deactivate the alarm and access your device safely.</string>
+
+
+    <string name="onboarding_title_4">Easy to Use</string>
+    <string name="onboarding_description_4">Simple one-tap activation. Customize sensitivity, alarm sounds, and more in settings.</string>
+    <string name="title_activity_on_boarding">OnBoardingActivity</string>
+
+    <string name="onboarding_next">Next</string>
+    <string name="onboarding_back">Back</string>
+    <string name="onboarding_start">Start</string>
+    <string name="onboarding_empty"></string>
+    <string name="onboarding_skip">Skip</string>
+    <string name="don_t_touch_my_phone">Don\'t Touch My Phone</string>
+    <string name="keep_your_phone_secure">Keep your phone secure</string>
+    <string name="setting">Setting</string>
+    <string name="action">Action</string>
+    <string name="your_phone_is_protected">Your phone is protected</string>
+    <string name="premium">Premium</string>
+    <string name="protection_inactive">Protection Inactive</string>
+    <string name="your_phone_is_protected_from_motion_detection">Your phone is protected from motion detection.</string>
+    <string name="tap_the_button_below_to_activate_alarm">Tap the button below to activate alarm</string>
+
+
+</resources>
