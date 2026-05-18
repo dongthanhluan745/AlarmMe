@@ -1,87 +1,65 @@
 package com.kiddev.alarmme.ui.home
 
-import androidx.annotation.DrawableRes
-import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
+import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
-import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
-import androidx.compose.foundation.layout.fillMaxWidth
-import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
-import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.rememberScrollState
-import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
-import androidx.compose.material3.ColorScheme
 import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
-import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
-import androidx.compose.ui.graphics.Color
-import androidx.compose.ui.res.painterResource
-import androidx.compose.ui.res.stringResource
-import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
-import com.kiddev.alarmme.R
-import com.kiddev.alarmme.ui.component.AppButton
-import com.kiddev.alarmme.ui.component.AppCard
+import com.kiddev.alarmme.ui.home.component.ButtonComponent
+import com.kiddev.alarmme.ui.home.component.CTAComponent
+import com.kiddev.alarmme.ui.home.component.FooterComponent
+import com.kiddev.alarmme.ui.home.component.HistoryStatisticComponent
+import com.kiddev.alarmme.ui.home.component.PremiumComponent
 import com.kiddev.alarmme.ui.home.component.ProtectionComponent
 import com.kiddev.alarmme.ui.theme.AlarmMeTheme
 
 @Composable
-fun HomeContent(modifier: Modifier = Modifier){
+fun HomeContent(modifier: Modifier = Modifier,
+                onPremiumClick: () -> Unit = {}) {
     Column(
         modifier = modifier
             .fillMaxSize()
-            .padding(16.dp, 0.dp, 16.dp, 16.dp)
-            .clip(RoundedCornerShape(0.dp, 0.dp, 16.dp, 16.dp))
+            .clip(RoundedCornerShape(
+                bottomStart = 16.dp,
+                bottomEnd = 16.dp
+            ))
             .background(color = MaterialTheme.colorScheme.primaryContainer)
             .verticalScroll(rememberScrollState())
+            .padding(8.dp),
+        verticalArrangement = Arrangement.spacedBy(12.dp)
 
     ) {
-        Spacer(modifier = Modifier.height(24.dp))
-
         ProtectionComponent()
 
-        Spacer(modifier = Modifier.height(24.dp))
-
-
         ButtonComponent()
-//
-//        HistoryStatisticComponent()
-//
-//        PremiumComponent()
-//
-//        CTAComponent()
-//
-//        FooterComponent()
 
-    }
-}
+        HistoryStatisticComponent()
 
-
-@Composable
-fun ButtonComponent(){
-    AppButton(text = "test",
-        onClick = {},
-        shadowElevation = 16.dp,
-        modifier = Modifier
-            .fillMaxWidth()
-            .padding(horizontal = 24.dp)
+        PremiumComponent(
+            onClick = onPremiumClick
         )
 
+        CTAComponent()
+
+        FooterComponent()
+
+    }
 }
 
 /* Preview*/
 
 @Preview(showBackground = true)
 @Composable
-fun HomeContentPreview(){
+fun HomeContentPreview() {
     AlarmMeTheme {
         HomeContent()
     }

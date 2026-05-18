@@ -31,6 +31,18 @@
     <string name="protection_inactive">Protection Inactive</string>
     <string name="your_phone_is_protected_from_motion_detection">Your phone is protected from motion detection.</string>
     <string name="tap_the_button_below_to_activate_alarm">Tap the button below to activate alarm</string>
+    <string name="activate_protection">Activate Protection</string>
+    <string name="lock">Lock</string>
+    <string name="stop_protection">Stop Protection</string>
+    <string name="statistics">Statistics</string>
+    <string name="view_stats">View Stats</string>
+    <string name="history">History</string>
+    <string name="view_alert">View Alert</string>
+    <string name="once_activated_any_touch_or_movement_will_trigger_the_alarm_use_your_pin_to_deactivate">Once activated, any touch or movement will trigger the alarm. Use your PIN to deactivate.</string>
+    <string name="protection_is_currently_active_any_touch_or_movem">Protection is currently active. Any touch or movem</string>
+    <string name="secure">Secure</string>
+    <string name="alarm">Alarm</string>
+    <string name="pin">PIN</string>
 
 
 </resources>

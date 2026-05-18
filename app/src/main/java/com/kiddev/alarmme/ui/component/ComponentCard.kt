@@ -18,13 +18,14 @@ import androidx.compose.ui.graphics.Shape
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import com.kiddev.alarmme.ui.theme.AlarmMeTheme
+import com.kiddev.alarmme.ui.theme.AlarmPalette
 
 @Composable
 fun AppCard(
     modifier: Modifier = Modifier,
     shape: Shape = RoundedCornerShape(16.dp),
-    backgroundColor: Color = MaterialTheme.colorScheme.surface,
-    borderColor: Color? = MaterialTheme.colorScheme.outline,
+    backgroundColor: Color = AlarmPalette.backgroundCard,
+    borderColor: Color? = AlarmPalette.borderCard,
     content: @Composable BoxScope.() -> Unit = {}
 ) {
 

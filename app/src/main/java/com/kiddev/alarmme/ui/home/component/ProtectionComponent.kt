@@ -35,9 +35,6 @@ fun ProtectionComponent(
     AppCard(
         modifier = Modifier
             .fillMaxWidth()
-            .padding(horizontal = 24.dp),
-        backgroundColor = MaterialTheme.colorScheme.surface,
-        borderColor = commonColor
     ) {
 
         Column(

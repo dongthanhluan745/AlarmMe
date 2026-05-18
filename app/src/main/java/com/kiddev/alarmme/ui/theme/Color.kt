@@ -22,4 +22,13 @@ object AlarmPalette {
 
     val Error = Color(0xFFFFB4AB)
     val OnError = Color(0xFF690005)
+
+    /**/
+    val borderCard = Color(0xFF364153)
+
+    val backgroundCard = Color(0xFF1E2939)
+
+    val white20 = Color(0x33FFFFFF)
+
+
 }
