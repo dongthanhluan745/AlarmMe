@@ -30,5 +30,11 @@ object AlarmPalette {
 
     val white20 = Color(0x33FFFFFF)
 
+    val textBodyColor = Color(0xFFFFE2E2)
 
+    val orange50 = Color(0x80733E0A)
+
+    val yellow = Color(0xFFFDC700)
+
+    val orange30 = Color(0x4D432004)
 }

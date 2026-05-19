@@ -53,7 +53,6 @@ fun ButtonComponent(
             painterResource(id = icon),
             contentDescription = stringResource(R.string.lock)
             , tint = MaterialTheme.colorScheme.onPrimary,
-            modifier = Modifier.padding(16.dp)
         )
         Text(text = stringResource(text),
             style = MaterialTheme.typography.titleLarge,

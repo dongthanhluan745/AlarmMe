@@ -14,6 +14,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
+import com.kiddev.alarmme.R
 import com.kiddev.alarmme.ui.home.component.ButtonComponent
 import com.kiddev.alarmme.ui.home.component.CTAComponent
 import com.kiddev.alarmme.ui.home.component.FooterComponent
@@ -21,10 +22,14 @@ import com.kiddev.alarmme.ui.home.component.HistoryStatisticComponent
 import com.kiddev.alarmme.ui.home.component.PremiumComponent
 import com.kiddev.alarmme.ui.home.component.ProtectionComponent
 import com.kiddev.alarmme.ui.theme.AlarmMeTheme
+import com.kiddev.alarmme.ui.theme.AppBrush
 
 @Composable
 fun HomeContent(modifier: Modifier = Modifier,
-                onPremiumClick: () -> Unit = {}) {
+                onPremiumClick: () -> Unit = {},
+                onProtectionClick: () -> Unit = {},
+                isProtectionActive: Boolean = false,
+) {
     Column(
         modifier = modifier
             .fillMaxSize()
@@ -40,7 +45,16 @@ fun HomeContent(modifier: Modifier = Modifier,
     ) {
         ProtectionComponent()
 
-        ButtonComponent()
+        if (isProtectionActive) {
+            ButtonComponent(
+                brush = AppBrush.OrangeGradient,
+                icon = R.drawable.ic_active,
+                text = R.string.stop_protection,
+                onClick = onProtectionClick,
+            )
+        } else {
+            ButtonComponent(onClick = onProtectionClick)
+        }
 
         HistoryStatisticComponent()
 

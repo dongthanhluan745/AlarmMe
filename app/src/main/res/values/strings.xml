@@ -43,6 +43,14 @@
     <string name="secure">Secure</string>
     <string name="alarm">Alarm</string>
     <string name="pin">PIN</string>
+    <string name="dialog_active_title">Activate Protection?</string>
+    <string name="your_phone_will_be_monitored_for_any_unauthorized">Your phone will be monitored for any unauthorized</string>
+    <string name="yes_active_now">Yes, Active Now</string>
+    <string name="cancel">Cancel</string>
+    <string name="alarm_will_trigger_on_any_touch">• Alarm will trigger on any touch</string>
+    <string name="enter_pin_to_deactivate">• Enter PIN to deactivate</string>
+    <string name="keep_your_phone_stable">• Keep your phone stable</string>
+    <string name="important">Important:</string>
 
 
 </resources>
